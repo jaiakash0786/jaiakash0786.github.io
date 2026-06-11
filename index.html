@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jaiakash P — Full Stack Developer & AI Enthusiast</title>
+  <meta name="description"
+    content="Portfolio of Jaiakash P, a Computer Science student at CIT Coimbatore specializing in Full Stack Development, AI/ML, and RAG systems." />
+  <meta name="keywords" content="Jaiakash P, portfolio, full stack developer, AI ML, React, FastAPI, Python" />
+  <meta name="author" content="Jaiakash P" />
+  <meta property="og:title" content="Jaiakash P — Developer Portfolio" />
+  <meta property="og:description" content="Full Stack Developer & AI Enthusiast | CSE @ CIT Coimbatore" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css?v=1.2" />
+</head>
+
+<body>
+
+  <!-- Background -->
+  <canvas id="particles-canvas"></canvas>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-logo">JP</div>
+    <ul class="nav-links" id="nav-menu">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#leetcode">LeetCode</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="assets/resume.pdf" target="_blank" id="nav-resume"><i class="fas fa-file-pdf"></i> Resume</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Hire Me</a>
+    <div class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-inner max-w">
+      <div class="hero-content">
+        <div class="hero-tag reveal">
+          <span>Available for Opportunities</span>
+        </div>
+        <h1 class="hero-name reveal reveal-delay-1">
+          Hi, I'm<br />
+          <span class="gradient-text">Jaiakash P</span>
+        </h1>
+        <p class="hero-typed reveal reveal-delay-2">
+          <span id="typed-text"></span><span class="typed-cursor">|</span>
+        </p>
+        <p class="hero-desc reveal reveal-delay-2">
+          CSE student at Coimbatore Institute of Technology, passionate about building intelligent systems, full-stack
+          applications, and solving real-world problems with code.
+        </p>
+        <div class="hero-btns reveal reveal-delay-3">
+          <a href="#projects" class="btn-primary" id="hero-view-work">View My Work</a>
+          <a href="assets/resume.pdf" target="_blank" class="btn-secondary" id="hero-resume"><i class="fas fa-file-pdf"></i> Resume</a>
+          <a href="#contact" class="btn-secondary" id="hero-contact">Get In Touch</a>
+        </div>
+        <div class="hero-socials reveal reveal-delay-4">
+          <a href="https://github.com/jaiakash0786" target="_blank" rel="noopener" class="social-icon"
+            id="social-github" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/in/jaiakash-p" target="_blank" rel="noopener" class="social-icon"
+            id="social-linkedin" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="https://leetcode.com/jaiakash_347" target="_blank" rel="noopener" class="social-icon"
+            id="social-leetcode" aria-label="LeetCode">
+            <i class="fas fa-code"></i>
+          </a>
+          <a href="mailto:jaiakashcoc@gmail.com" class="social-icon" id="social-email" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+      <div class="hero-image-wrap reveal reveal-delay-2">
+        <div class="hero-avatar-ring">
+          <img src="assets/avatar.png" alt="Jaiakash P - Developer Avatar" class="hero-avatar" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="max-w">
+      <p class="section-label reveal">Get to know me</p>
+      <h2 class="section-title reveal reveal-delay-1">About <span>Me</span></h2>
+      <div class="about-grid">
+        <div class="about-text reveal reveal-delay-1">
+          <p>
+            I'm <strong>Jaiakash P</strong>, a Computer Science &amp; Engineering student at <strong>Coimbatore Institute of Technology</strong> (2023–2027) with a CGPA of <strong>8.48</strong>. I build software at the intersection of AI, full-stack systems, and hardware.
+          </p>
+          <p>
+            My engineering experience is diverse—ranging from building AI-powered RAG pipelines and native Android/Flutter applications, to programming robotics using ROS and NVIDIA Jetson Nano. I'm also active in competitive programming with <strong>640+ solved problems</strong> on LeetCode.
+          </p>
+          <p>
+            Beyond technical development, I serve as a Design Head and Event Coordinator, driving collaborations at events like <strong>IIT Bombay's NEC</strong> and <strong>Google TechSprint</strong>.
+          </p>
+        </div>
+        <div class="edu-timeline reveal reveal-delay-2">
+          <h3 style="font-family:'Inter',sans-serif;font-weight:700;margin-bottom:1.5rem;font-size:1.2rem;">Education
+          </h3>
+          <div class="edu-item">
+            <div class="edu-card">
+              <div class="edu-degree">BE — Computer Science &amp; Engineering</div>
+              <div class="edu-school">Coimbatore Institute of Technology</div>
+              <div class="edu-meta">
+                <span>Aug 2023 – May 2027 · Coimbatore</span>
+                <span class="edu-score">CGPA: 8.48</span>
+              </div>
+            </div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-card">
+              <div class="edu-degree">Higher Secondary (Class XII)</div>
+              <div class="edu-school">Vani Vidyalaya Metric Hr Sec School</div>
+              <div class="edu-meta">
+                <span>Jun 2021 – Apr 2023 · Erode</span>
+                <span class="edu-score">Score: 97%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="max-w">
+      <p class="section-label reveal">What I work with</p>
+      <h2 class="section-title reveal reveal-delay-1">My <span>Skills</span></h2>
+      <div class="skills-grid">
+
+        <div class="skills-group reveal reveal-delay-1">
+          <div class="skills-category">💻 Languages</div>
+          <div class="skills-pills">
+            <span class="pill">Python</span>
+            <span class="pill">Java</span>
+            <span class="pill">Kotlin</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">C</span>
+            <span class="pill">C++</span>
+          </div>
+        </div>
+
+        <div class="skills-group reveal reveal-delay-2">
+          <div class="skills-category">⚡ Frontend</div>
+          <div class="skills-pills">
+            <span class="pill">HTML5</span>
+            <span class="pill">CSS3</span>
+            <span class="pill">React.js</span>
+            <span class="pill">AngularJS</span>
+            <span class="pill">Jetpack Compose</span>
+            <span class="pill">Streamlit</span>
+          </div>
+        </div>
+
+        <div class="skills-group reveal reveal-delay-1">
+          <div class="skills-category">🛠 Backend</div>
+          <div class="skills-pills">
+            <span class="pill">Node.js</span>
+            <span class="pill">Express.js</span>
+            <span class="pill">FastAPI</span>
+            <span class="pill">JSP / Servlets</span>
+          </div>
+        </div>
+
+        <div class="skills-group reveal reveal-delay-2">
+          <div class="skills-category">🤖 AI / ML</div>
+          <div class="skills-pills">
+            <span class="pill">RAG</span>
+            <span class="pill">NLP</span>
+            <span class="pill">BERT</span>
+            <span class="pill">Sentence Transformers</span>
+            <span class="pill">LLM Integration</span>
+            <span class="pill">Scikit-learn</span>
+            <span class="pill">NumPy</span>
+            <span class="pill">Pandas</span>
+            <span class="pill">Matplotlib</span>
+            <span class="pill">Seaborn</span>
+            <span class="pill">OpenCV</span>
+            <span class="pill">TensorRT</span>
+          </div>
+        </div>
+
+        <div class="skills-group reveal reveal-delay-3">
+          <div class="skills-category">📱 Mobile</div>
+          <div class="skills-pills">
+            <span class="pill">Android SDK</span>
+            <span class="pill">SpeechRecognizer</span>
+            <span class="pill">ExoPlayer</span>
+            <span class="pill">MediaStore</span>
+          </div>
+        </div>
+
+        <div class="skills-group reveal reveal-delay-3">
+          <div class="skills-category">🗄 Databases</div>
+          <div class="skills-pills">
+            <span class="pill">MySQL</span>
+            <span class="pill">Oracle</span>
+            <span class="pill">MongoDB</span>
+            <span class="pill">ChromaDB</span>
+            <span class="pill">JDBC</span>
+          </div>
+        </div>
+
+        <div class="skills-group reveal reveal-delay-4">
+          <div class="skills-category">🔧 Tools & DevOps</div>
+          <div class="skills-pills">
+            <span class="pill">Git</span>
+            <span class="pill">GitHub</span>
+            <span class="pill">Postman</span>
+            <span class="pill">Android Studio</span>
+            <span class="pill">VS Code</span>
+          </div>
+        </div>
+
+        <div class="skills-group reveal reveal-delay-4">
+          <div class="skills-category">📡 IoT & Robotics</div>
+          <div class="skills-pills">
+            <span class="pill">ESP8266</span>
+            <span class="pill">RFID (MFRC522)</span>
+            <span class="pill">Arduino</span>
+            <span class="pill">ROS</span>
+            <span class="pill">NVIDIA Jetson Nano</span>
+            <span class="pill">Raspberry Pi RP2040</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- LEETCODE -->
+  <section id="leetcode">
+    <div class="max-w">
+      <p class="section-label reveal">Competitive Programming</p>
+      <div style="display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:1rem; margin-bottom: 3rem;">
+        <h2 class="section-title reveal reveal-delay-1" style="margin-bottom:0;">LeetCode <span>Dashboard</span></h2>
+        <a href="https://leetcode.com/u/jaiakash_347/" target="_blank" rel="noopener" class="project-link reveal reveal-delay-2" style="font-size:0.95rem; font-weight:600; color:var(--cyan);">
+          leetcode.com/jaiakash_347 <i class="fas fa-external-link-alt"></i>
+        </a>
+      </div>
+      
+      <div class="leetcode-dashboard-grid reveal reveal-delay-2">
+        
+        <!-- Left: Contest Card -->
+        <div class="lc-card contest-card">
+          <div class="lc-card-row">
+            <div class="lc-metric-box">
+              <span class="lc-card-label">Contest Rating</span>
+              <span class="lc-card-value" id="lc-rating-val">-</span>
+            </div>
+            <div class="lc-metric-box">
+              <span class="lc-card-label">Global Ranking</span>
+              <span class="lc-card-value" id="lc-contest-rank">-</span>
+            </div>
+            <div class="lc-metric-box">
+              <span class="lc-card-label">Attended</span>
+              <span class="lc-card-value" id="lc-attended-val">-</span>
+            </div>
+          </div>
+          
+          <div class="lc-chart-wrapper">
+            <svg id="lc-rating-chart" viewBox="0 0 320 100" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="chart-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="var(--cyan)" stop-opacity="0.8" />
+                  <stop offset="100%" stop-color="var(--violet)" stop-opacity="0.8" />
+                </linearGradient>
+                <linearGradient id="fill-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="var(--cyan)" stop-opacity="0.2" />
+                  <stop offset="100%" stop-color="var(--bg)" stop-opacity="0.0" />
+                </linearGradient>
+              </defs>
+              <path id="lc-chart-fill" fill="url(#fill-grad)" d="" />
+              <path id="lc-chart-path" fill="none" stroke="url(#chart-grad)" stroke-width="2.5" d="" />
+            </svg>
+          </div>
+          
+          <div class="lc-card-row" style="margin-top: 1rem; border-top: 1px solid var(--border); padding-top: 0.75rem;">
+            <div class="lc-metric-box">
+              <span class="lc-card-label">Top Percentage</span>
+              <span class="lc-card-value" id="lc-top-percent">-</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Center: Solved Card -->
+        <div class="lc-card solved-card">
+          <div class="lc-solved-summary">
+            <div class="lc-stat-circle-box">
+              <svg class="progress-ring" width="110" height="110">
+                <circle class="progress-ring__background" stroke="rgba(255,255,255,0.05)" stroke-width="8" fill="transparent" r="46" cx="55" cy="55"/>
+                <circle id="lc-progress-bar" class="progress-ring__circle" stroke="var(--cyan)" stroke-width="8" fill="transparent" r="46" cx="55" cy="55" stroke-dasharray="289" stroke-dashoffset="289"/>
+              </svg>
+              <div class="lc-circle-text">
+                <span id="lc-solved-count">-</span>
+                <span class="lc-circle-sub">Solved</span>
+              </div>
+            </div>
+            <div class="lc-circle-meta">
+              <span class="lc-card-label">Total Questions</span>
+              <span class="lc-card-value" id="lc-total-questions" style="font-size: 1.1rem; font-weight:700;">-</span>
+            </div>
+          </div>
+          
+          <div class="lc-stat-details">
+            <div class="lc-detail-item easy">
+              <div class="lc-label-row">
+                <span class="lc-label">Easy</span>
+                <span class="lc-numbers"><span id="lc-easy-solved">-</span><small>/<span id="lc-easy-total">-</span></small></span>
+              </div>
+              <div class="lc-progress-container"><div class="lc-progress-fill" id="lc-easy-fill"></div></div>
+            </div>
+            
+            <div class="lc-detail-item medium">
+              <div class="lc-label-row">
+                <span class="lc-label">Medium</span>
+                <span class="lc-numbers"><span id="lc-medium-solved">-</span><small>/<span id="lc-medium-total">-</span></small></span>
+              </div>
+              <div class="lc-progress-container"><div class="lc-progress-fill" id="lc-medium-fill"></div></div>
+            </div>
+            
+            <div class="lc-detail-item hard">
+              <div class="lc-label-row">
+                <span class="lc-label">Hard</span>
+                <span class="lc-numbers"><span id="lc-hard-solved">-</span><small>/<span id="lc-hard-total">-</span></small></span>
+              </div>
+              <div class="lc-progress-container"><div class="lc-progress-fill" id="lc-hard-fill"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Badges Card -->
+        <div class="lc-card badges-card">
+          <div class="badges-header">
+            <span class="lc-card-label">Badges Earned</span>
+            <span class="badges-count" id="lc-badges-count">-</span>
+          </div>
+          <div class="badges-row" id="lc-badges-list">
+            <!-- Dynamically populated with badge icons -->
+            <div style="font-size: 2rem; opacity: 0.15;"><i class="fas fa-award"></i></div>
+          </div>
+          <div class="recent-badge-info">
+            <span class="lc-card-label">Most Recent Badge</span>
+            <span class="recent-badge-name" id="lc-recent-badge">-</span>
+          </div>
+        </div>
+
+        <!-- Bottom: Calendar Card -->
+        <div class="lc-card calendar-card">
+          <div class="calendar-header">
+            <span class="submissions-count" id="lc-year-submissions-title">- submissions in the past year</span>
+            <div class="calendar-meta">
+              <span>Active Days: <strong id="lc-active-days">-</strong></span>
+              <span>Max Streak: <strong id="lc-max-streak">-</strong></span>
+            </div>
+          </div>
+          <div class="lc-heatmap-wrapper">
+            <div class="lc-heatmap-months" id="lc-heatmap-months">
+              <!-- Dynamically generated month headers -->
+            </div>
+            <div class="lc-heatmap-grid" id="lc-heatmap-grid">
+              <!-- Heatmap square elements -->
+            </div>
+          </div>
+          <div class="heatmap-legend">
+            <span>Less</span>
+            <span class="legend-square lvl-0"></span>
+            <span class="legend-square lvl-1"></span>
+            <span class="legend-square lvl-2"></span>
+            <span class="legend-square lvl-3"></span>
+            <span class="legend-square lvl-4"></span>
+            <span>More</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="max-w">
+      <p class="section-label reveal">What I've built</p>
+      <h2 class="section-title reveal reveal-delay-1">Project <span>Timeline</span></h2>
+      <div class="proj-timeline">
+
+        <!-- 01 — Mini JARVIS Android: Jun 2026 (Current) -->
+        <div class="pt-item reveal reveal-delay-1">
+          <div class="pt-dot"></div>
+          <div class="pt-card">
+            <div class="pt-date-inside"><i class="fas fa-calendar-alt"></i> Jun 2026 &nbsp;<span style="background:rgba(34,211,238,0.15);color:var(--cyan);font-size:0.65rem;padding:0.15rem 0.5rem;border-radius:50px;border:1px solid rgba(34,211,238,0.3);">Current</span></div>
+            <div class="pt-num">01</div>
+            <h3 class="project-title">Mini JARVIS — Android Voice Assistant</h3>
+            <p class="project-desc">
+              A voice-controlled Android assistant that recognizes speech, parses intent, and executes actions —
+              calling contacts, playing songs, or opening videos. Built entirely with the native Android SDK
+              (SpeechRecognizer, MediaStore, ExoPlayer, ContactsContract). No AI APIs, no cloud — pure local.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Android</span>
+              <span class="tag">Kotlin</span>
+              <span class="tag">Jetpack Compose</span>
+              <span class="tag">SpeechRecognizer</span>
+              <span class="tag">ExoPlayer</span>
+            </div>
+            <a href="https://github.com/jaiakash0786/mini-jarvis-android" target="_blank" rel="noopener" class="project-link" id="proj8-link">
+              View on GitHub <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 02 — JetBot ROS AI Robot: Feb – Apr 2026 -->
+        <div class="pt-item pt-right reveal reveal-delay-2">
+          <div class="pt-dot"></div>
+          <div class="pt-card">
+            <div class="pt-date-inside"><i class="fas fa-calendar-alt"></i> Feb – Apr 2026</div>
+            <div class="pt-num">02</div>
+            <h3 class="project-title">JetBot ROS AI Robot</h3>
+            <p class="project-desc">
+              A high-performance AI robot built on ROS using NVIDIA Jetson Nano as the AI host and Raspberry Pi RP2040
+              as the microcontroller. Features keyboard/joystick teleoperation, real-time object detection using
+              SSD-MobileNet-V2 with TensorRT, CSI camera integration, SLAM mapping, and OpenCV visual processing.
+            </p>
+            <div class="project-tags">
+              <span class="tag">ROS</span>
+              <span class="tag">NVIDIA Jetson Nano</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">TensorRT</span>
+              <span class="tag">Python</span>
+              <span class="tag">SLAM</span>
+            </div>
+            <a href="https://github.com/jaiakash0786/jetbot-ros-ai-robot" target="_blank" rel="noopener" class="project-link" id="proj5-link">
+              View on GitHub <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 03 — AI-Powered ATS Platform: Jul 2025 – Apr 2026 -->
+        <div class="pt-item reveal reveal-delay-1">
+          <div class="pt-dot"></div>
+          <div class="pt-card">
+            <div class="pt-date-inside"><i class="fas fa-calendar-alt"></i> Jul 2025 – Apr 2026</div>
+            <div class="pt-num">03</div>
+            <h3 class="project-title">AI-Powered Role-Aware ATS Platform</h3>
+            <p class="project-desc">
+              An AI-driven resume evaluation platform with role-specific ATS scoring using RAG and Llama-3.3-70B.
+              Features multi-level resume parsing, skill gap analysis, and personalized learning paths with dedicated
+              student and recruiter dashboards.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Machine Learning</span>
+              <span class="tag">RAG</span>
+              <span class="tag">Llama-3.3-70B</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">React</span>
+            </div>
+            <a href="https://github.com/jaiakash0786/SkillSense_Intelligent_AI_Driven_Platform" target="_blank" rel="noopener" class="project-link" id="proj1-link">
+              View on GitHub <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 04 — IoT Smart Token Dispenser: Dec 2025 – Jan 2026 -->
+        <div class="pt-item pt-right reveal reveal-delay-2">
+          <div class="pt-dot"></div>
+          <div class="pt-card">
+            <div class="pt-date-inside"><i class="fas fa-calendar-alt"></i> Dec 2025 – Jan 2026</div>
+            <div class="pt-num">04</div>
+            <h3 class="project-title">IoT Smart Token Dispenser</h3>
+            <p class="project-desc">
+              An ESP8266 + RFID-based smart token dispenser with a full-stack web dashboard for real-time monitoring
+              and admin control. Students tap their RFID card — the system validates stock, dispenses a token, and logs
+              the event, all tracked live in a premium dark-mode web UI.
+            </p>
+            <div class="project-tags">
+              <span class="tag">ESP8266</span>
+              <span class="tag">RFID</span>
+              <span class="tag">Arduino</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">C++</span>
+            </div>
+            <a href="https://github.com/jaiakash0786/iot-token-dispenser" target="_blank" rel="noopener" class="project-link" id="proj4-link">
+              View on GitHub <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 05 — SRS CMS Microservice Platform: Oct 2025 -->
+        <div class="pt-item reveal reveal-delay-1">
+          <div class="pt-dot"></div>
+          <div class="pt-card">
+            <div class="pt-date-inside"><i class="fas fa-calendar-alt"></i> Oct 2025</div>
+            <div class="pt-num">05</div>
+            <h3 class="project-title">SRS CMS Microservice Platform</h3>
+            <p class="project-desc">
+              A full-stack microservice-based Content Management System built with a JavaScript/Node.js backend and
+              a responsive HTML/CSS frontend. Includes structured SRS documentation, system diagrams, and modular
+              service architecture designed for scalability and maintainability.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Microservices</span>
+              <span class="tag">CSS</span>
+              <span class="tag">HTML</span>
+            </div>
+            <a href="https://github.com/jaiakash0786/srs_micro_2305086" target="_blank" rel="noopener" class="project-link" id="proj6-link">
+              View on GitHub <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 06 — E-Commerce Website: Sep – Oct 2025 -->
+        <div class="pt-item pt-right reveal reveal-delay-2">
+          <div class="pt-dot"></div>
+          <div class="pt-card">
+            <div class="pt-date-inside"><i class="fas fa-calendar-alt"></i> Sep – Oct 2025</div>
+            <div class="pt-num">06</div>
+            <h3 class="project-title">E-Commerce Website</h3>
+            <p class="project-desc">
+              Full-stack e-commerce web app for managing car parts. Includes user authentication, product catalog,
+              shopping cart, balance handling, order processing, and an admin dashboard with complete CRUD operations.
+            </p>
+            <div class="project-tags">
+              <span class="tag">JSP</span>
+              <span class="tag">Servlets</span>
+              <span class="tag">Apache Tomcat</span>
+              <span class="tag">MySQL</span>
+            </div>
+            <a href="https://github.com/jaiakash0786/ecommerce-web" target="_blank" rel="noopener" class="project-link" id="proj3-link">
+              View on GitHub <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 07 — Streamlit Price Spread Predictor: Feb – Apr 2025 -->
+        <div class="pt-item reveal reveal-delay-1">
+          <div class="pt-dot"></div>
+          <div class="pt-card">
+            <div class="pt-date-inside"><i class="fas fa-calendar-alt"></i> Feb – Apr 2025</div>
+            <div class="pt-num">07</div>
+            <h3 class="project-title">Streamlit Price Spread Predictor</h3>
+            <p class="project-desc">
+              A Streamlit-based app to predict optimal purchase and export quantities for agricultural products.
+              Integrated city-wise profit analysis, interactive visualizations, and downloadable reports with detailed
+              graphs.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">Scikit-learn</span>
+              <span class="tag">Joblib</span>
+            </div>
+            <a href="https://github.com/jaiakash0786/price-spread-predictor" target="_blank" rel="noopener" class="project-link" id="proj2-link">
+              View on GitHub <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 08 — Library Management System: Nov – Dec 2024 -->
+        <div class="pt-item pt-right reveal reveal-delay-2">
+          <div class="pt-dot"></div>
+          <div class="pt-card">
+            <div class="pt-date-inside"><i class="fas fa-calendar-alt"></i> Nov – Dec 2024</div>
+            <div class="pt-num">08</div>
+            <h3 class="project-title">Library Management System</h3>
+            <p class="project-desc">
+              A complete library management application enabling librarians to manage book inventory, member
+              registrations, issue and return transactions, and fine calculations. Built with a clean Java-based
+              backend and persistent database storage for reliable record keeping.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Java</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">JDBC</span>
+              <span class="tag">Swing</span>
+            </div>
+            <a href="https://github.com/jaiakash0786/librarymanagementsystem" target="_blank" rel="noopener" class="project-link" id="proj7-link">
+              View on GitHub <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section id="achievements">
+    <div class="max-w">
+      <p class="section-label reveal">Recognition</p>
+      <h2 class="section-title reveal reveal-delay-1">Achievements &amp; <span>Awards</span></h2>
+      <div class="achievements-grid">
+        <div class="achievement-card reveal reveal-delay-1">
+          <div class="achievement-badge">🏆</div>
+          <h3 class="achievement-title">Smart India Hackathon 2025</h3>
+          <div class="achievement-sub">Internal Finalist · Team ID 62898</div>
+          <p class="achievement-desc">Developed SustainaFarm — a gamified platform promoting sustainable farming through
+            AI-based crop guidance, simulation features, real-time tracking, and an eco-score reward system.</p>
+        </div>
+        <div class="achievement-card reveal reveal-delay-2">
+          <div class="achievement-badge">🥇</div>
+          <h3 class="achievement-title">TechSprint 2025 — Google</h3>
+          <div class="achievement-sub">Top 25 Finalist Nationwide</div>
+          <p class="achievement-desc">Recognized among the top 25 teams for developing Academics Ghostwriter — an
+            intelligent academic assistance platform focused on structured content generation and productivity
+            enhancement.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEADERSHIP -->
+  <section id="leadership">
+    <div class="max-w">
+      <p class="section-label reveal">Beyond code</p>
+      <h2 class="section-title reveal reveal-delay-1">Leadership &amp; <span>Experience</span></h2>
+      <div class="proj-timeline">
+
+        <!-- Apr 2026: H2S -->
+        <div class="pt-item reveal reveal-delay-1">
+          <div class="pt-dot pt-dot-violet"></div>
+          <div class="pt-card">
+            <div class="pt-date-inside pt-date-violet"><i class="fas fa-calendar-alt"></i> Apr 2026</div>
+            <div class="leadership-icon-inline">📱</div>
+            <div class="leadership-role">Core Contributor — H2S (House of Hackers)</div>
+            <div class="leadership-org">Google Hackathon Collaboration</div>
+            <p class="leadership-desc">Co-developed H2S (House of Hackers), a collaborative mobile application built with Flutter and Dart. Designed key starter pages, application logic modules, and integrated resources for a Google Hackathon submission.</p>
+            <a href="https://github.com/parishith-MR/H2S" target="_blank" rel="noopener" class="project-link" style="margin-top:0.5rem;font-size:0.75rem;color:var(--violet);" id="h2s-link">
+              View Repository <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Mar 2026: March Machine Learning Mania 2026 -->
+        <div class="pt-item pt-right reveal reveal-delay-2">
+          <div class="pt-dot pt-dot-violet"></div>
+          <div class="pt-card">
+            <div class="pt-date-inside pt-date-violet"><i class="fas fa-calendar-alt"></i> Mar 2026</div>
+            <div class="leadership-icon-inline">📊</div>
+            <div class="leadership-role">Participant — March Machine Learning Mania 2026</div>
+            <div class="leadership-org">Kaggle Competition</div>
+            <p class="leadership-desc">Built predictive models to forecast the outcomes of the 2026 NCAA Men's and Women's Basketball Tournaments. Developed machine learning algorithms leveraging historical game statistics, team performance metrics, and seeding data.</p>
+            <a href="https://www.kaggle.com/code/jaiakashcoc0786/march-mania" target="_blank" rel="noopener" class="project-link" style="margin-top:0.5rem;font-size:0.75rem;color:var(--violet);" id="kaggle-march-mania-link">
+              View Notebook <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 19 Feb 2026: CyberGaze -->
+        <div class="pt-item reveal reveal-delay-1">
+          <div class="pt-dot pt-dot-violet"></div>
+          <div class="pt-card">
+            <div class="pt-date-inside pt-date-violet"><i class="fas fa-calendar-alt"></i> 19 Feb 2026</div>
+            <div class="leadership-icon-inline">🛡️</div>
+            <div class="leadership-role">Core Contributor — CyberGaze DFIR</div>
+            <div class="leadership-org">Open-Source Collaboration</div>
+            <p class="leadership-desc">Co-developed a closed-loop Digital Forensics and Incident Response (DFIR) prototype. Designed RAG chat log parsing in FastAPI, NIST incident orchestration in Spring Boot, and custom dashboard components in React. Developed for the Internal Hackathon by the CSE Department at CIT, Coimbatore.</p>
+            <a href="https://github.com/Praveenkumar1817/CyberGaze" target="_blank" rel="noopener" class="project-link" style="margin-top:0.5rem;font-size:0.75rem;color:var(--violet);" id="cybergaze-link">
+              View Repository <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 2025–2026 -->
+        <div class="pt-item pt-right reveal reveal-delay-2">
+          <div class="pt-dot pt-dot-violet"></div>
+          <div class="pt-card">
+            <div class="pt-date-inside pt-date-violet"><i class="fas fa-calendar-alt"></i> 2025 – 2026</div>
+            <div class="leadership-icon-inline">🎨</div>
+            <div class="leadership-role">Design Head — Cryptera 2K26</div>
+            <div class="leadership-org">College Technical Fest</div>
+            <p class="leadership-desc">Designed event posters and promotional materials using Canva and edited reels
+              using CapCut, ensuring consistent branding and timely execution across all event communications.</p>
+          </div>
+        </div>
+
+        <!-- 2025–2026 -->
+        <div class="pt-item reveal reveal-delay-1">
+          <div class="pt-dot pt-dot-violet"></div>
+          <div class="pt-card">
+            <div class="pt-date-inside pt-date-violet"><i class="fas fa-calendar-alt"></i> 2025 – 2026</div>
+            <div class="leadership-icon-inline">📋</div>
+            <div class="leadership-role">Event Coordinator — ASCII</div>
+            <div class="leadership-org">Dept. of CSE</div>
+            <p class="leadership-desc">Organized and managed technical events and workshops, ensuring smooth execution
+              and enhanced student engagement across departmental activities.</p>
+          </div>
+        </div>
+
+        <!-- 2024 -->
+        <div class="pt-item pt-right reveal reveal-delay-2">
+          <div class="pt-dot pt-dot-violet"></div>
+          <div class="pt-card">
+            <div class="pt-date-inside pt-date-violet"><i class="fas fa-calendar-alt"></i> 2024</div>
+            <div class="leadership-icon-inline">🚀</div>
+            <div class="leadership-role">National Entrepreneurship Challenge (NEC) 2024</div>
+            <div class="leadership-org">IIT Bombay</div>
+            <p class="leadership-desc">Participated in a national-level entrepreneurship program, collaborating on
+              startup ideation and business strategy while gaining exposure to innovation and leadership at IIT Bombay.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CERTIFICATES -->
+  <section id="certificates">
+    <div class="max-w">
+      <p class="section-label reveal">Credentials</p>
+      <h2 class="section-title reveal reveal-delay-1">My <span>Certificates</span></h2>
+      <div class="certs-grid">
+        <div class="cert-card reveal reveal-delay-1">
+          <div class="cert-icon">🌐</div>
+          <div>
+            <div class="cert-name">HTML &amp; CSS, JavaScript</div>
+            <div class="cert-issuer">Guvi</div>
+          </div>
+        </div>
+        <div class="cert-card reveal reveal-delay-2">
+          <div class="cert-icon">🐍</div>
+          <div>
+            <div class="cert-name">Python Essentials 1 &amp; 2</div>
+            <div class="cert-issuer">Cisco Networking Academy</div>
+          </div>
+        </div>
+        <div class="cert-card reveal reveal-delay-3">
+          <div class="cert-icon">⚙️</div>
+          <div>
+            <div class="cert-name">C++ Essentials &amp; Data Structures</div>
+            <div class="cert-issuer">Scaler</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="max-w">
+      <p class="section-label reveal">Let's talk</p>
+      <h2 class="section-title reveal reveal-delay-1">Get In <span>Touch</span></h2>
+      <div class="contact-wrapper">
+        <div class="contact-info reveal reveal-delay-1">
+          <p>I'm always open to discussing new opportunities, interesting projects, or just a friendly chat about tech.
+            Feel free to reach out!</p>
+          <div class="contact-links">
+            <a href="mailto:jaiakashcoc@gmail.com" class="contact-link" id="contact-email">
+              <span class="contact-link-icon"><i class="fas fa-envelope"></i></span>
+              <span class="contact-link-text">jaiakashcoc@gmail.com</span>
+            </a>
+            <a href="tel:+919659669515" class="contact-link" id="contact-phone">
+              <span class="contact-link-icon"><i class="fas fa-phone"></i></span>
+              <span class="contact-link-text">+91 96596 69515</span>
+            </a>
+            <a href="https://linkedin.com/in/jaiakash-p" target="_blank" rel="noopener" class="contact-link"
+              id="contact-linkedin">
+              <span class="contact-link-icon"><i class="fab fa-linkedin-in"></i></span>
+              <span class="contact-link-text">linkedin.com/in/jaiakash-p</span>
+            </a>
+            <a href="https://github.com/jaiakash0786" target="_blank" rel="noopener" class="contact-link"
+              id="contact-github">
+              <span class="contact-link-icon"><i class="fab fa-github"></i></span>
+              <span class="contact-link-text">github.com/jaiakash0786</span>
+            </a>
+            <a href="https://leetcode.com/jaiakash_347" target="_blank" rel="noopener" class="contact-link"
+              id="contact-leetcode">
+              <span class="contact-link-icon"><i class="fas fa-code"></i></span>
+              <span class="contact-link-text">leetcode.com/jaiakash_347</span>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form reveal reveal-delay-2" id="contact-form">
+          <!-- Web3Forms Access Key (Get your free key from web3forms.com) -->
+          <input type="hidden" name="access_key" value="cb5d81d1-3f5a-4712-aaa6-1b35b390a06c" />
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="What's on your mind?" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary" id="contact-submit">Send Message ✉️</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Crafted by <span>Jaiakash P</span> · 2026 · All rights reserved</p>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button id="scroll-top" class="scroll-top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="js/main.js?v=1.2"></script>
+</body>
+
+</html>
